@@ -7,58 +7,64 @@
 <meta name="description" content="FlipCue privacy policy.">
 <link rel="canonical" href="https://flipcue.app/privacy.html">
 <link rel="stylesheet" href="style.css">
-<link rel="icon" href="img/icon.png">
+<link rel="icon" href="img/icon-64.png" sizes="64x64" type="image/png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#131728">
+<meta name="theme-color" content="#faf7f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121318" media="(prefers-color-scheme: dark)">
 <meta name="apple-itunes-app" content="app-id=6813861780">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="FlipCue">
 <meta property="og:title" content="Privacy Policy · FlipCue">
 <meta property="og:description" content="FlipCue privacy policy.">
 <meta property="og:url" content="https://flipcue.app/privacy.html">
-<meta property="og:image" content="https://flipcue.app/img/og.png">
+<meta property="og:image" content="https://flipcue.app/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="FlipCue on iPhone: a Coach bag found for $12 with recent sales of $45 to $100, a Buy or Skip verdict, where it nets most, and saved scan history.">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Privacy Policy · FlipCue">
+<meta name="twitter:description" content="FlipCue privacy policy.">
+<meta name="twitter:image" content="https://flipcue.app/img/og.jpg">
+<meta name="twitter:image:alt" content="FlipCue on iPhone: a Coach bag found for $12 with recent sales of $45 to $100, a Buy or Skip verdict, where it nets most, and saved scan history.">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="bar">
-  <a class="wordmark" href="index.html"><img src="img/icon.png" alt="" width="28" height="28">FlipCue</a>
-  <nav><a href="index.html">Home</a><a href="support.html">Support</a><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a></nav>
+  <a class="wordmark" href="index.html"><img src="img/icon-64.png" alt="" width="28" height="28">FlipCue</a>
+  <nav aria-label="Main"><a href="index.html#how">How it works</a><a href="index.html#pricing">Pricing</a><a href="index.html#faq">FAQ</a><a href="support.html">Support</a></nav>
+  <a class="btn btn-small" href="https://apps.apple.com/app/id6813861780">Get the app</a>
 </header>
-<main>
+<main id="main">
 <h1>FlipCue Privacy Policy</h1>
-<p><em>Last updated: 30 September 2026</em></p>
+<p><em>Last updated: 12 October 2026</em></p>
 <h2>The short version</h2>
-<p>FlipCue has no accounts, no logins and no advertising identifiers. Photos you scan are sent to our server to identify the item and look up comparable listings, and are <strong>not stored</strong>. Your scan history stays on your phone.</p>
+<p>FlipCue has no accounts and no logins, and it uses your advertising identifier only if you allow it when iOS asks (see &quot;Ad attribution&quot; below). Photos you scan are sent to our server to identify the item and look up comparable listings, and are <strong>not stored</strong>. Your scan history stays on your phone.</p>
 <h2>What we handle</h2>
-<p><strong>Photos you scan.</strong> When you scan an item, the app shrinks the photo on your device and sends it to our server. The server passes it to an AI provider to identify the item, uses the resulting description to search for comparable sales and listings, and returns the result. <strong>The photo itself is not saved.</strong> We cache the *result* — the item description and price range — against a hash of the image so that scanning the same item again is instant and free. The hash cannot be turned back into your photo.</p>
-<p>If the item has a barcode, the app reads it on your device and we skip the photo upload entirely.</p>
+<p><strong>Photos you scan.</strong> When you scan an item, the app shrinks the photo on your device and sends it to our server. The server passes it to an AI provider to identify the item, uses the resulting description to search for comparable sales and listings, and returns the result. <strong>The photo itself is not saved.</strong> We cache the <em>result</em> — the item description and price range — against a hash of the image so that scanning the same item again is instant. The hash cannot be turned back into your photo.</p>
+<p>If the item has a barcode, the app reads it on your device and we skip the photo upload entirely; only the barcode number is sent.</p>
+<p><strong>Shelf photos.</strong> If you use Shelf scan (Pro), one photo of many items - a shelf of books, a crate of records - is handled exactly like a single photo: sent to our server and the AI provider to read the titles, not stored, and each item found is priced and saved to the history on your phone.</p>
 <p><strong>A random device identifier.</strong> The app generates a random ID on first launch and sends it with each scan so we can apply the daily scan limit and stop abuse. It is not your device&#x27;s identifier, is not shared with anyone, and is not linked to you. Deleting the app discards it.</p>
-<p><strong>A subscription token.</strong> If you subscribe, Apple gives the app an anonymous token (<code>appAccountToken</code>). We send it with scans so the right usage limit is applied. It does not identify you and we cannot use it to contact you.</p>
+<p><strong>A subscription token.</strong> If you subscribe, Apple gives the app an anonymous token (<code>appAccountToken</code>). We send it with scans so the right usage limit is applied. It does not identify you and we cannot use it to contact you. While a Premium Weekly trial is running, the app also tells our server so with each sold-price check (the <code>X-FlipCue-Trial</code> header), so the trial&#x27;s daily limit on those checks is applied; this is information about your purchase state, not an identifier.</p>
+<p><strong>Your purchase history, through RevenueCat.</strong> We use RevenueCat to process subscriptions alongside Apple. RevenueCat receives the record of your FlipCue purchases from the App Store (which plan, when it started, whether it is a free trial, renewals, cancellations and refunds) under a random, anonymous ID that the app creates on first launch. We never give RevenueCat your name, email, Apple ID or any other detail that identifies you, so this record is <strong>not linked to your identity</strong>. We use it to know whether a subscription is active and to see, in total, how many people start trials, subscribe and cancel. Purchase events (such as a trial starting, a renewal or a cancellation) also reach our server from RevenueCat, carrying the anonymous ID only as a one-way hash, the plan, the price and the time; we keep them to count subscriptions and never to identify you. The app also sends that same anonymous ID with scans, so our server can ask RevenueCat whether the subscription is active instead of taking the app&#x27;s word for it. When RevenueCat is in use, the app passes Apple&#x27;s Search Ads attribution token to RevenueCat once per install, so we can see which Apple Search Ads campaigns lead to subscriptions. That token comes from Apple and carries no advertising identifier.</p>
+<p><strong>Ad attribution (only if you allow it).</strong> After onboarding, iOS asks whether FlipCue may track you across other companies&#x27; apps and websites. If you tap Allow, FlipCue shares your device&#x27;s advertising identifier and its vendor identifier and IP address with RevenueCat for ad attribution, so we can tell which ads bring people to the app. If you tap Ask App Not to Track, none of these are collected. You can change your mind at any time in iOS Settings &gt; Privacy &amp; Security &gt; Tracking. The app also sends RevenueCat a few non-identifying facts under the same anonymous ID: how many scans you have made and by which method (photo, typed, barcode or shelf), the date of your first scan, whether you finished onboarding, which paywall you last saw, whether you reached the daily trial limit, the app version and your App Store country. No photos, item names, prices or contact details are included.</p>
 <p><strong>Anonymous usage counts.</strong> The app counts a few screens and actions, such as &quot;paywall shown&quot;, &quot;onboarding skipped&quot; or &quot;scan completed&quot;, and sends them to our server in small batches. Each one carries only the event name, an optional category (like which screen), the app version and the date. No identifier of any kind goes with them (not the random device ID above, and not the subscription token), and the server does not keep individual events or IP addresses for them: it only adds one to a daily total, such as &quot;412 scans completed on 3 October in version 1.3.0&quot;. We use these totals to see where people get stuck or give up, so we can improve the app. They are not used for advertising and cannot be traced back to you.</p>
 <p><strong>Your scan history.</strong> Stored on your phone only. We never receive it. It is removed when you delete a scan, clear your history in Settings, or delete the app. The CSV export is generated on your device and only goes wherever you choose to send it.</p>
 <h2>What we do not do</h2>
 <ul>
 <li>We do not create accounts or ask for your name, email or address.</li>
-<li>We do not use advertising identifiers, run ads, or track you across apps.</li>
+<li>We do not use your advertising identifier unless you allow it, and we do not run ads.</li>
 <li>We do not sell or share personal information.</li>
 <li>We do not know your location. Marketplace searches are not location-based.</li>
 <li>We do not store your photos.</li>
 </ul>
 <h2>Who else is involved</h2>
 <ul>
-<li><strong>An AI provider</strong> (Anthropic) receives the scanned photo to identify the</li>
-</ul>
-<p>item. They process it to return a result and do not use it to train models.</p>
-<ul>
-<li><strong>eBay</strong> receives text search terms derived from the identification — never</li>
-</ul>
-<p>your photo — through their official Browse API.</p>
-<ul>
-<li><strong>SoldComps</strong>, a service that provides recent eBay sale prices, receives</li>
-</ul>
-<p>the same text search terms — never your photo, your device identifier or anything else about you.</p>
-<ul>
+<li><strong>An AI provider</strong> (Anthropic) receives the scanned photo to identify the item. They process it to return a result and do not use it to train models.</li>
+<li><strong>eBay</strong> receives text search terms derived from the identification, or the barcode number when the item has one — never your photo — through eBay&#x27;s official listing API.</li>
+<li><strong>Barcode lookup services</strong> receive only the barcode number when a scan has one: our server sends it to a product database (UPCitemdb) to find the product&#x27;s name, and if that finds nothing and the barcode is not a book&#x27;s ISBN, also to <strong>Discogs</strong>, a music database, to see whether it is a record, CD or cassette. Nothing else about you or your scan goes to either, and results from Discogs are labelled &quot;Data provided by Discogs&quot;.</li>
+<li><strong>A sold-price data service</strong>, which returns recent sale prices for comparable items, receives only the same text search terms — never your photo, your device identifier or anything else about you.</li>
+<li><strong>RevenueCat</strong> processes your purchase history (see above) under an anonymous ID, to manage subscriptions and count trials and renewals. It never receives your photos, your scan history or anything that identifies you.</li>
 <li><strong>Apple</strong> handles all payments. We never see your payment details.</li>
 </ul>
 <h2>Children</h2>
@@ -74,13 +80,13 @@
   <div class="footgrid">
     <div>
       <p class="wordmark-foot">FlipCue: Buy or Skip</p>
-      <p>Scan · Fees · Profit. A resale second opinion for the thrift aisle.</p>
-      <p><a href="https://apps.apple.com/app/id6813861780">App Store</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
+      <p>Scan · Fees · Profit. A resale second opinion for the thrift aisle, on iPhone.</p>
+      <p class="footlinks"><a href="https://apps.apple.com/app/id6813861780">App Store</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="mailto:support@flipcue.app">support@flipcue.app</a></p>
     </div>
     <div>
       <p>FlipCue is not affiliated with, endorsed by, or sponsored by eBay, Poshmark or Mercari. Their names appear only to identify whose published fee rates an estimate uses.</p>
       <p class="disclaimer">Estimate only — not an appraisal. Actual sale prices vary.</p>
-      <p>&copy; 2026 FlipCue</p>
+      <p>App Store is a service mark of Apple Inc. &copy; 2026 FlipCue</p>
     </div>
   </div>
 </footer>
